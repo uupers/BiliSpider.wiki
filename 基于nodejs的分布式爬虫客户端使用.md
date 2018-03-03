@@ -81,7 +81,7 @@ const packageFetchInsertAsync = async (pid, mids) => {
             }
         }).catch(err => {
             mids.push(mid)
-            console.error(`${nowstr()} mid=${mid}`, err)
+            // console.error(`${nowstr()} mid=${mid}`, err)
         });
         // 这里多使用一个变量，防止在sleep过程中sleepms值发生改变
         const trueSleepTime = sleepms
