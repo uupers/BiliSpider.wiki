@@ -10,6 +10,7 @@
 然后在命令窗口输入
 ```bash
 git clone git@github.com:uupers/BiliSpider.git
+cd BiliSpider/node-spider-dist
 npm install
 ```
 出现这个就表示安装成功（Warning 可以无视）
