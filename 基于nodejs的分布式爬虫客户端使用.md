@@ -44,3 +44,8 @@ mongodb://spiderrd:spiderrd@45.32.68.44:37017/bilibili_spider
 
 ps : 使用python远程访问请参考[connect_to_remote_mongodb_demo.ipynb](https://github.com/uupers/BiliSpider/blob/master/connect_to_remote_mongodb_demo.ipynb)
 
+ps2：如果你只是想获取UP主的用户信息的话，可以使用以下连接
+```
+mongodb://spiderrd:spiderrd@45.32.68.44:37017/up_info
+```
+里面已经包含了150万的UP主用户信息
