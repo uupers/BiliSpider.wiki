@@ -86,7 +86,7 @@ Header
 Body
 - mid => 用户ID， eg：2654670
 
-PS: 本API必须使用POST请求，Referer必须是B站的地址
+PS: 本API必须使用POST请求，Referer必须是B站的地址；本API有爬取频率限制，大概10次每秒
 
 ### 输出：
 和get形式的API基本类似，多了注册时间
