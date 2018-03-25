@@ -9,7 +9,7 @@
 
 然后在命令窗口输入
 ```bash
-git clone git@github.com:uupers/BiliSpider.git
+git clone https://github.com/uupers/BiliSpider.git
 cd BiliSpider/node-spider-dist
 npm install
 ```
