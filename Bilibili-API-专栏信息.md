@@ -2,58 +2,49 @@ https://api.bilibili.com/x/article/viewinfo?id={article_id}
 
 输入： article_id => 视频的cv号
 
-  输出： JSON格式如下
+  输出： JSON格式如下（无中文解释者为未知）
 
 "data":
 
-      data":{
+{"author_name" -> 作者, 
 
-"like":0,
+"coin" -> 0, 
 
-"attention":未知,
+"is_author" -> False, 
+ 
+"attention" -> False, 
 
-"favorite":未知,
+"title" -> 标题, 
 
-"coin":未知,"
+"show_later_watch" -> True, 
 
-stats":{
+"like" -> 0, 
 
-"view":阅读量,
+"favorite" -> False, 
 
-"favorite":收藏数,
+"banner_url" -> "", 
 
-"like":喜欢数,
+"stats" -> {
 
-"dislike":未知,
+"dislike" -> 0, 
 
-"reply":回复,
+"view" -> 阅读, 
 
-"share":分享,
+"like" -> 喜欢, 
+   
+"favorite" -> 收藏, 
 
-"coin":收到硬币数,
+"share" -> 1, 
 
-"title":标题,
+"reply" ->回复, 
 
-"banner_url":未知,
+"coin" -> 硬币}, 
+"mid" -> 29762504, 
+"image_urls" -> 封面, 
 
-"mid":未知,
+"shareable" -> True, 
 
-"author_name":作者id,
+"origin_image_urls" -> 头图, 
 
-"is_author":true/false，未知,
-
-"image_urls":头图,
-
-"origin_image_urls":原图（大概）,
-
-"shareable":未知,
-
-"show_later_watch":未知,
-
-"show_small_window":未知,
-
-"in_list":未知},
-
-"message":未知,
-
-"ttl":未知}
+"show_small_window" -> True, 
+"in_list" -> False}
