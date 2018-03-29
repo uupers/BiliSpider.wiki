@@ -4,47 +4,41 @@ https://api.bilibili.com/x/article/viewinfo?id={article_id}
 
   输出： JSON格式如下（无中文解释者为未知）
 
-"data":
-
-{"author_name" -> 作者, 
-
-"coin" -> 0, 
-
-"is_author" -> False, 
- 
-"attention" -> False, 
-
-"title" -> 标题, 
-
-"show_later_watch" -> True, 
-
-"like" -> 0, 
-
-"favorite" -> False, 
-
-"banner_url" -> "", 
-
-"stats" -> {
-
-"dislike" -> 0, 
-
-"view" -> 阅读, 
-
-"like" -> 喜欢, 
-   
-"favorite" -> 收藏, 
-
-"share" -> 1, 
-
-"reply" ->回复, 
-
-"coin" -> 硬币}, 
-"mid" -> 29762504, 
-"image_urls" -> 封面, 
-
-"shareable" -> True, 
-
-"origin_image_urls" -> 头图, 
-
-"show_small_window" -> True, 
-"in_list" -> False}
+```javascript
+{
+    code: 0,
+    data: {
+        like: 0,
+        attention: false, //我是否关注
+        favorite: false,  //我是否收藏
+        coin: 0,  //我投币数量
+        stats: {
+            view: 847,
+            favorite: 207, //收藏
+            like: 16, //喜欢
+            dislike: 0, //不喜欢
+            reply: 29,//回复
+            share: 1,
+            coin: 2 //硬币
+        },
+        view: 0, // 阅读
+        title: "专栏行为准则", // 标题
+        banner_url: "https://i0.hdslb.com/bfs/archive/b68d74c09cc378ed0175faabe3295c14fa6b7c77.jpg@272-232-1180-701a_90p.webp",
+        mid: 91221505,
+        author_name: "gggwvg", // 作者
+        is_author: true,
+        image_urls: [
+            "https://i0.hdslb.com/bfs/article/653a2847c1bdb959859edc1ff30088309e5af5de.webp"
+        ],
+        origin_image_urls: [ //头图
+            "https://i0.hdslb.com/bfs/archive/b68d74c09cc378ed0175faabe3295c14fa6b7c77.jpg_90p.webp"
+        ],
+        shareable: true,
+        show_later_watch: true,
+        show_small_window: true,
+        in_list: false
+    },
+    message: "0",
+    ttl: 1
+}
+```
