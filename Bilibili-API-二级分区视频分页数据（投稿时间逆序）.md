@@ -1,7 +1,7 @@
  `http://api.bilibili.com/x/web-interface/newlist?rid={rid}&pn={pn}&ps={ps}`
 
       输入：
-      * rid => 二级分区编号
+      * rid => 二级分区编号 (参见那个分区对应表)
       * pn => 页数
       * ps => 单页显示条目数（上限 50）
 
