@@ -1,10 +1,12 @@
 `https://api.bilibili.com/x/tag/archive/tags?aid={aid}`
 
-`输入： video_id => 视频的av号
+```输入： video_id => 视频的av号
 
   输出： JSON格式如下`
 
-`  "data": [
+```  
+```
+"data": [
     {
       "tag_id": "tag编号",
       "tag_name": "tag名称",
@@ -26,4 +28,5 @@
       "hated": 0
     },
     ...
-]`
+]
+```
