@@ -1,6 +1,6 @@
 `https://api.bilibili.com/x/player/pagelist?aid={aid}`
 
-输入：
+### 输入：
 - aid => 视频ID，eg：21907297
 
 ### 输出：
