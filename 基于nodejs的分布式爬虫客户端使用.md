@@ -1,3 +1,5 @@
+2018-04-28更新：由于Mongo数据源不再维护，该教程已经废弃
+
 ### 准备
 代码的下载需要 git ，没有的可到 [官网](https://git-scm.com/) 下载安装
 代码的运行需要 nodejs ，没有的可到 [官网](http://nodejs.cn/download/) 下载安装
