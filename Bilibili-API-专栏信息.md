@@ -42,3 +42,9 @@ https://api.bilibili.com/x/article/viewinfo?id={article_id}
     ttl: 1
 }
 ```
+
+
+
+
+ps:https://api.bilibili.com/x/web-interface/article/early?jsonp=jsonp&aid=
+可以用于获取专栏作者信息
